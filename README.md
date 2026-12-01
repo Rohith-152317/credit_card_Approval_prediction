@@ -351,6 +351,7 @@ venv\Scripts\Activate.ps1
 ### Git Bash
 
 ```bash
+cd C:\Users\Admin\Credit_Card_Approval_Prediction
 source venv/Scripts/activate
 ```
 
