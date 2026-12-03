@@ -1,4 +1,4 @@
-# 💳 Credit Card Approval Prediction using Machine Learning
+# 💳 Credit Card Approval Prediction using Machine Learning 
 
 <div align="center">
 
